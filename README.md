@@ -1,8 +1,11 @@
-# 王凤仪 · 修身视角
+# 王凤仪 · 修身视角与书库检索
 
-这是一份按女娲流程蒸馏的 Agent Skill。用途是修身：遇事先找自己的不是，不怨人，也不向对方讨道。它不是医疗工具，也不能代替就医。
+这是一份按女娲流程蒸馏的 Agent Skill。用途有两层：
 
-王凤仪（1864–1937）没有亲笔著作。这里的「著作」都是他口述、弟子和后人整理的记录。
+1. 修身：遇事先找自己的不是，不怨人，也不向对方讨道。
+2. 检索：作为整个仓库书库的入口，帮助查章节、做研究，并按记录讲王凤仪一系的性理讲病。
+
+它不是医疗工具，也不能代替就医。王凤仪（1864–1937）没有亲笔著作。这里的「著作」都是他口述、弟子和后人整理的记录。
 
 ## 怎么用
 
@@ -28,22 +31,61 @@ cp -R wang-fengyi-skill/wang-fengyi-perspective ~/.cursor/skills/
 - 切换到王凤仪
 - 不怨人
 - 认不是
+- 查王凤仪
+- 讲病
+- 性理
 
 一般性的问题不会自动触发。
 
-全文在 `sources/`，不在 skill 目录里。安装 skill 不会带上这些原文。要核对原句，打开 `sources/`，书目和版本见 `sources/README.md`。
+## 三种取书方式
+
+- **本地有仓库**：直接读 `sources/chapters/` 里的章节。原书仍在 `sources/*.txt`。
+- **只装了 skill**：按 `wang-fengyi-perspective/references/access.md` 里的链接取章。国内访问 GitHub 不稳时，先用 jsDelivr 或 jsdmirror。
+- **豆包、Kimi**：打开章节网页，或把单章文件当作附件。不要一次上传全书。
+
+安装 skill 不会带上原文。索引在 skill 里，正文在仓库里。
 
 ## 目录
 
 ```
-wang-fengyi-perspective/   可单独安装的 skill
+wang-fengyi-perspective/          可单独安装的 skill
   SKILL.md
   references/
-sources/                   原文，不随 skill 安装
+    retrieval.md                  检索方法
+    jiangbing.md                  讲病流程和引用规范
+    access.md                     本地、GitHub、镜像
+    catalog.md                    书目
+    lineage.md                    弟子和再传
+    external.md                   外部资料
+    extend.md                     以后怎么加
+    indexes/                      主题、概念、五行、病名、伦理、案例
+sources/                          原文，不随 skill 安装
+  *.txt                           原书，未改字
+  chapters/                       按章拆开的检索本
+scripts/build_chapters.py         重新拆章
 README.md
 CHANGELOG.md
 LICENSE
 ```
+
+## 讲病时怎么查
+
+1. 先说有病就医，药不要停。
+2. 用病名、五行、伦理或案例索引找到章节。
+3. 打开原文，区分王凤仪记录、弟子转述、后人讲解。
+4. 找不到就说找不到，不编。
+
+细目见 `wang-fengyi-perspective/references/jiangbing.md`。
+
+## 以后怎么加
+
+- 加书：原文放进 `sources/`，在 `scripts/build_chapters.py` 登记章题，运行拆章脚本，再补索引。
+- 加人物：写进 `references/lineage.md`，查清是弟子还是再传。
+- 加外部资料：先核对链接，再写进 `references/external.md`。
+
+完整步骤见 `wang-fengyi-perspective/references/extend.md`。
+
+刘有生的《让阳光自然播洒》在另一个仓库：https://github.com/gty3310/liu-yousheng-skill 。全文目前在 PR #1，尚未合并进该仓库的 `main`。链接和核对日期见 `references/lineage.md`。
 
 ## 依据
 
