@@ -1,6 +1,6 @@
 # 素材出处
 
-全文不在本 skill 里。核对原句时，打开仓库 `sources/`，不要把全文拷进本目录。
+全文不在本 skill 里。核对原句时，按 `retrieval.md` 打开 `sources/chapters/` 里的章节，或读原书 `sources/`。不要把全文拷进本目录。书目见 `catalog.md`。
 
 核心依据是《不怨人》，又名《化性谈》，12 章 118 条。条号索引见 `buyuanren-index.md`。
 
